@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa Middle-Earth Celebration 2026</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=MedievalSharp&display=swap" rel="stylesheet">
+    <style>
+        .programa-page {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background: rgba(245, 240, 232, 0.98);
+            border: 4px solid var(--color-accent);
+            border-radius: 15px;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 40px rgba(62, 39, 35, 0.5);
+        }
+        
+        .programa-header {
+            text-align: center;
+            border-bottom: 3px solid var(--color-accent);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .programa-title {
+            font-family: var(--font-accent);
+            font-size: 2.5rem;
+            color: #2c1810;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+            font-weight: 700;
+        }
+        
+        .programa-subtitle {
+            font-size: 1.3rem;
+            color: #2c1810;
+            margin: 10px 0;
+            font-weight: 600;
+        }
+        
+        .programa-info {
+            background: rgba(212, 196, 176, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid var(--color-accent);
+        }
+        
+        .programa-section {
+            margin: 40px 0;
+        }
+        
+        .section-header {
+            background: linear-gradient(135deg, var(--color-secondary), var(--color-accent));
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--color-brown);
+        }
+        
+        .section-header h2 {
+            color: var(--color-light);
+            font-size: 1.8rem;
+            margin: 0;
+            font-family: var(--font-accent);
+        }
+        
+        .programa-item {
+            background: rgba(232, 220, 196, 0.4);
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            border-left: 4px solid var(--color-accent);
+            transition: all 0.3s ease;
+        }
+        
+        .programa-item:hover {
+            border-left-color: var(--color-primary);
+            transform: translateX(10px);
+            background: rgba(212, 196, 176, 0.6);
+        }
+        
+        .time-slot {
+            color: #8b6624;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        .activity-title {
+            color: #2c1810;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .activity-description {
+            color: #2c1810;
+            line-height: 1.6;
+            margin: 5px 0;
+            font-weight: 500;
+        }
+        
+        .participants {
+            color: #4a3326;
+            font-style: italic;
+            margin-top: 10px;
+            font-weight: 600;
+        }
+        
+        .back-button {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--color-primary);
+            color: var(--color-dark);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 20px 0;
+        }
+        
+        .back-button:hover {
+            background: transparent;
+            color: var(--color-primary);
+            border: 2px solid var(--color-primary);
+        }
+        
+        .print-button {
+            float: right;
+            background: var(--color-secondary);
+            color: var(--color-light);
+        }
+        
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        ul li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        ul li::before {
+            content: '⚔️';
+            position: absolute;
+            left: 0;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .back-button, .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="particles" id="particles"></div>
+    
+    <div class="container">
+        <a href="index.html" class="back-button">⬅️ Volver a la página principal</a>
+        <button onclick="window.print()" class="back-button print-button">🖨️ Imprimir / Guardar PDF</button>
+        
+        <div class="programa-page" id="programa-content">
+            <!-- Header del Programa -->
+            <div class="programa-header">
+                <h1 class="programa-title">PROGRAMA DE MANO</h1>
+                <p class="programa-subtitle">Middle-Earth Celebration Weekend 2026</p>
+                <p class="programa-subtitle">25.º aniversario de las películas de</p>
+                <p style="color: var(--color-primary); font-weight: bold; font-size: 1.2rem;">
+                    The Lord of the Rings: The Fellowship of the Ring<br>
+                    The Lord of the Rings: The Two Towers<br>
+                    The Lord of the Rings: The Return of the King
+                </p>
+            </div>
+
+            <!-- Información General -->
+            <div class="programa-info">
+                <p><strong style="color: #8b6624;">📍 Lugar:</strong> IFEMA Madrid – Sala de Convenciones</p>
+                <p><strong style="color: #8b6624;">📅 Fechas:</strong> Sábado 12 y Domingo 13 de octubre de 2026</p>
+                <p><strong style="color: #8b6624;">👥 Aforo:</strong> 400 asistentes</p>
+                <p><strong style="color: #8b6624;">🎫 Apertura al público general:</strong> Domingo por la tarde (zona de stands)</p>
+            </div>
+
+            <!-- Bienvenida -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>🌟 BIENVENIDA</h2>
+                </div>
+                <p class="activity-description">
+                    Bienvenido a la celebración oficial del 25.º aniversario de una de las trilogías más influyentes de la historia del cine. 
+                    Este fin de semana reunimos a especialistas, músicos, académicos y aficionados para revivir el viaje por la Tierra Media 
+                    que marcó a generaciones.
+                </p>
+            </div>
+
+            <!-- Día 1 - Sábado -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>⚔️ DÍA 1 – SÁBADO 12 DE OCTUBRE</h2>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">09:00 – 10:00 | Acreditaciones</span>
+                    <p class="activity-description">Recogida de acreditaciones y acceso a la sala principal.</p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">10:00 – 10:30 | Acto de Apertura</span>
+                    <p class="participants">
+                        Con la participación de:<br>
+                        • Dr. Andoni Cossio – Especialista en Tolkien<br>
+                        • Prof. Jane Johnson – Editora y experta en literatura fantástica<br>
+                        • Equipo organizador del evento
+                    </p>
+                </div>
+
+                <div class="section-header" style="margin-top: 30px;">
+                    <h2>🎬 PROYECCIONES – VERSIONES EXTENDIDAS</h2>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">11:00 – 14:30 | Proyección – Parte 1</span>
+                    <p class="activity-description">Primera mitad de la versión extendida. Pausa breve incluida.</p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">14:30 – 16:00 | Descanso</span>
+                    <p class="activity-description">Tiempo libre para comida. Zona exterior con food trucks temáticos.</p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">16:00 – 19:30 | Proyección – Parte 2</span>
+                    <p class="activity-description">Segunda mitad de la versión extendida.</p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">19:30 – 21:00 | Mesa Redonda</span>
+                    <p class="activity-title">La Tierra Media: Arte, Música y Mitología</p>
+                    <p class="participants">
+                        Participan:<br>
+                        • Prof. Jane Johnson<br>
+                        • Dr. Tom Emanuel<br>
+                        • Caspar Reiff (The Tolkien Ensemble)<br>
+                        Moderación por el equipo de producción
+                    </p>
+                </div>
+            </div>
+
+            <!-- Día 2 - Domingo -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>🗡️ DÍA 2 – DOMINGO 13 DE OCTUBRE</h2>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">10:00 – 12:00 | Ciclo de Charlas Especializadas</span>
+                    <ul style="margin-top: 10px;">
+                        <li><strong>"De la palabra al mito: fundamentos de la obra de Tolkien"</strong> – Dr. Andoni Cossio</li>
+                        <li><strong>"La estética de la Tierra Media en el cine"</strong> – Especialista invitado</li>
+                        <li><strong>"Poesía, música y adaptación: El trabajo del Tolkien Ensemble"</strong> – Caspar Reiff</li>
+                    </ul>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">12:00 – 14:00 | Actividades y Stands</span>
+                    <ul style="margin-top: 10px;">
+                        <li>Exposición de réplicas de armas y atrezo</li>
+                        <li>Muestra de ilustraciones inspiradas en John Howe</li>
+                        <li>Taller "Introducción a las lenguas creadas por Tolkien"</li>
+                        <li>Firma de autógrafos para asistentes VIP</li>
+                        <li>Zona de merchandising oficial</li>
+                    </ul>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">14:00 – 17:00 | Apertura de Stands al Público General</span>
+                    <p class="activity-description">
+                        El acceso general gratuito incluye únicamente zona de stands y exposición.<br>
+                        <strong style="color: #a04039;">No se permite acceso a charlas ni salas de proyección durante este tramo.</strong>
+                    </p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">17:00 – 18:00 | Acto de Cierre</span>
+                    <p class="activity-description">
+                        Agradecimientos finales a asistentes, ponentes, patrocinadores y voluntarios.<br>
+                        Se anunciarán los ganadores del sorteo temático exclusivo para acreditados.
+                    </p>
+                </div>
+
+                <div class="programa-item">
+                    <span class="time-slot">18:00 – 20:00 | Espacio de Networking</span>
+                    <p class="activity-description">
+                        Oportunidad para conversar, compartir experiencias y despedir la celebración.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tipos de Entrada -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>🎫 TIPOS DE ENTRADA</h2>
+                </div>
+
+                <div class="programa-item">
+                    <p class="activity-title">🎟️ Entrada Standard</p>
+                    <ul>
+                        <li>Acceso completo a actividades y proyecciones durante dos días</li>
+                        <li>Charlas</li>
+                        <li>Zona de stands</li>
+                        <li>Acreditación estándar</li>
+                    </ul>
+                </div>
+
+                <div class="programa-item">
+                    <p class="activity-title">👑 Entrada VIP</p>
+                    <p class="activity-description">Todo lo anterior, más:</p>
+                    <ul>
+                        <li>Asientos preferentes en proyecciones y charlas</li>
+                        <li>Sesión Meet & Greet con ponentes</li>
+                        <li>Pack exclusivo de recuerdo</li>
+                        <li>Acreditación premium</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Normas del Evento -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>📜 NORMAS DEL EVENTO</h2>
+                </div>
+                <div class="programa-item">
+                    <ul>
+                        <li>No se permite grabar las proyecciones</li>
+                        <li>Permitido cosplay sin elementos peligrosos</li>
+                        <li>Fotografías únicamente en las zonas habilitadas</li>
+                        <li>El acceso a actividades está sujeto al aforo de cada sala</li>
+                        <li>Las salidas de emergencia deben permanecer despejadas</li>
+                        <li>Los menores deben estar acompañados en todo momento</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Cómo Llegar -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>🗺️ CÓMO LLEGAR</h2>
+                </div>
+                <div class="programa-item">
+                    <ul>
+                        <li>Metro: Línea 8 (estación IFEMA)</li>
+                        <li>Autobuses urbanos con parada próxima</li>
+                        <li>Parking disponible en el recinto</li>
+                    </ul>
+                    <p class="activity-description" style="margin-top: 15px;">
+                        <strong>Recordatorio:</strong> el transporte no está incluido en la entrada.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Punto de Información -->
+            <div class="programa-section">
+                <div class="section-header">
+                    <h2>ℹ️ PUNTO DE INFORMACIÓN</h2>
+                </div>
+                <div class="programa-item">
+                    <p class="activity-description">
+                        <strong style="color: #8b6624;">📍 Ubicado en el vestíbulo del recinto</strong><br>
+                        <strong style="color: #8b6624;">🕐 Horario:</strong> 10:00 – 20:00 ambos días
+                    </p>
+                    <p class="activity-description" style="margin-top: 15px;">
+                        <strong>Servicios:</strong> objetos perdidos, accesibilidad, incidencias y consultas generales.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div style="text-align: center; margin-top: 50px; padding-top: 30px; border-top: 2px solid var(--color-primary);">
+                <p style="color: var(--color-primary); font-style: italic; font-size: 1.2rem;">
+                    "Un Anillo para gobernarlos a todos..."
+                </p>
+                <p style="color: var(--color-light); margin-top: 15px;">
+                    Nos vemos en la Tierra Media 🗡️
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.userway.org/widget.js"
+      data-account="HPZq0jKQE3"
+    ></script>
+</body>
+</html>

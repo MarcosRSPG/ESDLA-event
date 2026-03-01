@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evento del Señor de los Anillos - IFEMA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=MedievalSharp&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo animado con partículas -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="main-title">La Comunidad se Reúne en IFEMA</h1>
+            <p class="subtitle">Un Viaje a la Tierra Media</p>
+            <div class="header-decoration">⚔️ 🗡️ 👑 🗡️ ⚔️</div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#programa">� Programa</a></li>
+                <li><a href="#mapa">📍 Ubicación</a></li>
+                <li><a href="#normas">� Normas</a></li>
+                <li><a href="#puntos-interes">� Puntos de Interés</a></li>
+                <li><a href="#seguridad">🛡️ Seguridad</a></li>
+                <li><a href="#informacion">ℹ️ Información</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección Programa -->
+    <section id="programa" class="section programa-section">
+        <div class="container">
+            <h2 class="section-title">� Programa del Evento</h2>
+            <div class="section-decoration"></div>
+            <p class="section-description">
+                "Toda buena historia merece un embellecimiento" - Consulta todos los detalles de nuestro evento
+            </p>
+
+            <div class="programa-banner">
+                <div class="programa-content">
+                    <div class="programa-icon">📜</div>
+                    <h3>Middle-Earth Celebration Weekend 2026</h3>
+                    <p class="programa-dates">📅 12-13 de Octubre, 2026</p>
+                    <p class="programa-description">
+                        Programa completo con horarios, charlas, proyecciones y todas las actividades especiales del evento.
+                        Incluye información sobre entradas VIP, acceso general, ponentes invitados y más.
+                    </p>
+                    <div class="programa-buttons">
+                        <a href="programa.html" target="_blank" class="btn btn-primary programa-btn">
+                            📖 Ver Programa Completo
+                        </a>
+                        <a href="programa.html" target="_blank" class="btn btn-secondary programa-btn" onclick="setTimeout(() => window.print(), 100)">
+                            📥 Descargar PDF
+                        </a>
+                    </div>
+                    <div class="programa-highlights">
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎬</span>
+                            <span>Proyecciones Versión Extendida</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎤</span>
+                            <span>Charlas con Especialistas</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🎭</span>
+                            <span>Actividades & Cosplay</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-icon">🛍️</span>
+                            <span>Zona de Merchandising</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Mapa -->
+    <section id="mapa" class="section map-section">
+        <div class="container">
+            <h2 class="section-title">🗺️ El Camino a IFEMA</h2>
+            <div class="section-decoration"></div>
+            <p class="section-description">
+                "No todos los que deambulan están perdidos" - Encuentra tu camino hacia el evento
+            </p>
+            
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.8251648837544!2d-3.6206847!3d40.4648936!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4228c3b5c2d70d%3A0x8e6f5e8c8b4b6e1a!2sIFEMA%20-%20Feria%20de%20Madrid!5e0!3m2!1ses!2ses!4v1645454545454!5m2!1ses!2ses" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            
+            <div class="map-info">
+                <div class="info-card">
+                    <h3>📍 Dirección</h3>
+                    <p>IFEMA - Feria de Madrid<br>
+                    Av. del Partenón, 5<br>
+                    28042 Madrid, España</p>
+                    <a href="https://maps.google.com/?q=IFEMA+Madrid" target="_blank" class="btn btn-primary">
+                        Abrir en Google Maps
+                    </a>
+                </div>
+                <div class="info-card">
+                    <h3>🚇 Cómo Llegar</h3>
+                    <p><strong>Metro:</strong> Línea 8 - Estación Feria de Madrid<br>
+                    <strong>Autobús:</strong> Líneas 112, 122<br>
+                    <strong>Parking:</strong> Disponible en el recinto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Normas del Evento -->
+    <section id="normas" class="section normas-section">
+        <div class="container">
+            <h2 class="section-title">� Normas del Evento</h2>
+            <div class="section-decoration"></div>
+            <p class="section-description">
+                "Las leyes deben ser obedecidas para mantener el orden en el reino"
+            </p>
+
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <div class="rule-icon">🎭</div>
+                    <h3>Caracterización</h3>
+                    <p>Se anima a los asistentes a venir caracterizados como sus personajes favoritos de la Tierra Media. ¡Deja volar tu imaginación!</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">⚔️</div>
+                    <h3>Armas de Recreación</h3>
+                    <p><strong>IMPORTANTE:</strong> Las personas caracterizadas NO podrán portar armas de recreación (espadas, dagas, arcos, etc.) en el recinto por motivos de seguridad.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">�</div>
+                    <h3>Entrada</h3>
+                    <p>La entrada debe presentarse en el control de acceso. Conserva tu pulsera identificativa durante todo el evento.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">📸</div>
+                    <h3>Fotografía</h3>
+                    <p>Respeta la privacidad de otros asistentes. Pide permiso antes de fotografiar a personas caracterizadas.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">🚭</div>
+                    <h3>Zona Libre de Humo</h3>
+                    <p>Prohibido fumar dentro del recinto. Zonas habilitadas en el exterior.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">🔊</div>
+                    <h3>Respeto</h3>
+                    <p>Mantén un comportamiento respetuoso. No se tolerarán faltas de respeto, acoso o conductas inapropiadas.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">🎒</div>
+                    <h3>Equipaje</h3>
+                    <p>Solo se permiten mochilas pequeñas. Bolsas grandes deberán dejarse en consigna.</p>
+                </div>
+
+                <div class="rule-card">
+                    <div class="rule-icon">⏰</div>
+                    <h3>Horario</h3>
+                    <p>El evento abre de 10:00 a 22:00h. Último acceso 30 minutos antes del cierre.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Puntos de Interés -->
+    <section id="puntos-interes" class="section interest-section">
+        <div class="container">
+            <h2 class="section-title">� Puntos de Interés</h2>
+            <div class="section-decoration"></div>
+            <p class="section-description">
+                "Una taberna agradable en un lugar extraño puede ser una verdadera bendición"
+            </p>
+
+            <div class="interest-grid">
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">🍔</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Food Trucks - Zona Hobbiton</h3>
+                        <p>Degusta deliciosas hamburguesas, perritos y comida internacional. Ubicados en la entrada norte del recinto.</p>
+                        <span class="location-tag">📍 Entrada Norte</span>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">🍕</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Taberna Pony Pisador</h3>
+                        <p>Pizzas artesanales y bocadillos gourmet. Disfruta de un festín digno de hobbits.</p>
+                        <span class="location-tag">📍 Pabellón 3</span>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">🍺</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Cervecería de Bree</h3>
+                        <p>Bebidas artesanales y refrescos. Bar con temática medieval para disfrutar entre actividades.</p>
+                        <span class="location-tag">📍 Zona Central</span>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">🍰</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Dulces de Rivendel</h3>
+                        <p>Repostería y cafetería. Disfruta de pasteles élticos y bebidas calientes.</p>
+                        <span class="location-tag">📍 Pabellón 5</span>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1505933207116-58cebcef7928?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">🛍️</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Mercado de Gondor</h3>
+                        <p>Tienda oficial con merchandising exclusivo del evento. Figuras, réplicas y recuerdos.</p>
+                        <span class="location-tag">📍 Hall Principal</span>
+                    </div>
+                </div>
+
+                <div class="interest-card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1516826957135-700dedea698c?w=800');">
+                        <div class="card-overlay">
+                            <span class="card-icon">�</span>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Escenario Principal</h3>
+                        <p>Actividades, concursos de cosplay y actuaciones en vivo durante todo el día.</p>
+                        <span class="location-tag">📍 Pabellón 1</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reglas del Área y Stands -->
+    <section id="stands" class="section stands-section">
+        <div class="container">
+            <h2 class="section-title">🏰 Reglas del Área y Stands</h2>
+            <div class="section-decoration"></div>
+
+            <div class="stands-content">
+                <div class="stands-list">
+                    <div class="stand-rule">
+                        <span class="rule-number">1</span>
+                        <div>
+                            <h4>Respeto a los Expositores</h4>
+                            <p>No toques productos sin permiso. Los expositores están para ayudarte y responder tus preguntas.</p>
+                        </div>
+                    </div>
+
+                    <div class="stand-rule">
+                        <span class="rule-number">2</span>
+                        <div>
+                            <h4>Filas Organizadas</h4>
+                            <p>Respeta el turno en stands populares. El personal indicará el orden de acceso.</p>
+                        </div>
+                    </div>
+
+                    <div class="stand-rule">
+                        <span class="rule-number">3</span>
+                        <div>
+                            <h4>Zonas Delimitadas</h4>
+                            <p>No cruces las barreras. Algunas áreas están restringidas por seguridad o necesidades técnicas.</p>
+                        </div>
+                    </div>
+
+                    <div class="stand-rule">
+                        <span class="rule-number">4</span>
+                        <div>
+                            <h4>Consumiciones</h4>
+                            <p>No se permite comida o bebida cerca de los stands con productos electrónicos o delicados.</p>
+                        </div>
+                    </div>
+
+                    <div class="stand-rule">
+                        <span class="rule-number">5</span>
+                        <div>
+                            <h4>Sesiones de Fotos</h4>
+                            <p>Las sesiones de fotos con figuras a tamaño real tienen horarios específicos. Consulta la programación.</p>
+                        </div>
+                    </div>
+
+                    <div class="stand-rule">
+                        <span class="rule-number">6</span>
+                        <div>
+                            <h4>Compras</h4>
+                            <p>Verifica tu compra antes de salir del stand. Las devoluciones siguen las políticas de cada expositor.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seguridad -->
+    <section id="seguridad" class="section security-section">
+        <div class="container">
+            <h2 class="section-title">🛡️ Pautas de Seguridad</h2>
+            <div class="section-decoration"></div>
+            <p class="section-description">
+                "Hasta el más pequeño puede cambiar el curso del futuro" - Tu seguridad es nuestra prioridad
+            </p>
+
+            <div class="security-grid">
+                <div class="security-card emergency">
+                    <h3>🚨 Emergencias</h3>
+                    <p>En caso de emergencia, diríjase a la salida más cercana. Siga las instrucciones del personal de seguridad.</p>
+                    <div class="emergency-contact">
+                        <strong>Teléfono de Emergencia: 112</strong>
+                    </div>
+                </div>
+
+                <div class="security-card">
+                    <h3>👮 Personal de Seguridad</h3>
+                    <p>Identificados con chaleco naranja. No dudes en acercarte si necesitas ayuda o reportar algún incidente.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>🏥 Asistencia Médica</h3>
+                    <p>Punto de primeros auxilios ubicado en el Hall Principal. Personal médico disponible durante todo el evento.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>👶 Niños Perdidos</h3>
+                    <p>Si pierdes a un niño, contacta inmediatamente con el personal. Punto de encuentro en Información.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>🔍 Objetos Perdidos</h3>
+                    <p>Oficina de objetos perdidos en el mostrador de información. Reporta o recupera objetos extraviados.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>🚫 Objetos Prohibidos</h3>
+                    <ul class="prohibited-list">
+                        <li>Armas (reales o de recreación para caracterizados)</li>
+                        <li>Sustancias ilegales</li>
+                        <li>Bebidas alcohólicas externas</li>
+                        <li>Objetos punzantes o contundentes</li>
+                        <li>Drones o dispositivos voladores</li>
+                        <li>Mascotas (excepto perros guía)</li>
+                    </ul>
+                </div>
+
+                <div class="security-card">
+                    <h3>� Iluminación de Emergencia</h3>
+                    <p>El recinto cuenta con iluminación de emergencia. En caso de corte, mantén la calma y espera instrucciones.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>💧 Hidratación</h3>
+                    <p>Fuentes de agua potable disponibles. Mantente hidratado, especialmente si llevas traje completo.</p>
+                </div>
+
+                <div class="security-card">
+                    <h3>� WiFi Gratuito</h3>
+                    <p>Red WiFi: "IFEMA_EVENTO_LotR"<br>Para compartir con familiares tu ubicación en caso necesario.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Información -->
+    <section id="informacion" class="section info-section">
+        <div class="container">
+            <h2 class="section-title">ℹ️ Punto de Información</h2>
+            <div class="section-decoration"></div>
+
+            <div class="info-grid">
+                <div class="info-box main-info">
+                    <h3>📍 Ubicación del Punto de Información</h3>
+                    <p>El mostrador de información principal está ubicado en el <strong>Hall Central</strong>, justo en la entrada principal del evento.</p>
+                    <p><strong>Horario:</strong> 9:30 - 22:30h</p>
+                    <p><strong>Servicios disponibles:</strong></p>
+                    <ul>
+                        <li>Información general del evento</li>
+                        <li>Programación de actividades</li>
+                        <li>Mapa del recinto</li>
+                        <li>Objetos perdidos</li>
+                        <li>Asistencia especial</li>
+                        <li>Punto de encuentro</li>
+                    </ul>
+                </div>
+
+                <div class="info-box">
+                    <h3>📞 Contacto</h3>
+                    <p><strong>Teléfono Información:</strong><br>+34 912 345 678</p>
+                    <p><strong>Email:</strong><br>info@eventolotrifema.es</p>
+                    <p><strong>Web:</strong><br>www.eventolotrifema.es</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>🕐 Horarios</h3>
+                    <p><strong>Viernes:</strong> 16:00 - 22:00h</p>
+                    <p><strong>Sábado:</strong> 10:00 - 22:00h</p>
+                    <p><strong>Domingo:</strong> 10:00 - 20:00h</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>♿ Accesibilidad</h3>
+                    <p>El recinto es completamente accesible para personas con movilidad reducida.</p>
+                    <p>Solicita asistencia en el punto de información.</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>🎟️ Precios</h3>
+                    <p><strong>Entrada General:</strong> 25€</p>
+                    <p><strong>Niños (5-12 años):</strong> 15€</p>
+                    <p><strong>Pack Familiar:</strong> 60€</p>
+                    <p><strong>Menores de 5 años:</strong> Gratis</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>🌐 Redes Sociales</h3>
+                    <p>Síguenos y comparte tu experiencia:</p>
+                    <p><strong>#EventoLotRIFEMA</strong></p>
+                    <p><strong>#TierraMediaMadrid</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-quote">
+                    <p>"El camino sigue y sigue desde la puerta..."</p>
+                    <span>- Bilbo Bolsón</span>
+                </div>
+                <div class="footer-info">
+                    <p>&copy; 2026 Evento El Señor de los Anillos - IFEMA Madrid</p>
+                    <p>Organizado con ❤️ para todos los fans de la Tierra Media</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script
+      src="https://cdn.userway.org/widget.js"
+      data-account="HPZq0jKQE3"
+    ></script>
+</body>
+</html>
